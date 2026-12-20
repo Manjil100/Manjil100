@@ -14,6 +14,7 @@ I'm in the final year of a **Bachelor of Applied Information Technology** at Toi
 |---|---|---|---|
 | **[SubnetScope](https://github.com/Manjil100/subnetscope)** | IPv4 subnet calculator, binary visualiser and VLSM planner | JavaScript · 40 unit tests · GitHub Actions | [Live ↗](https://subnetscope.vercel.app) |
 | **[Tactile](https://github.com/Manjil100/tactile-ui)** | 10 UI micro-interactions with live demos and the code behind each | CSS · JavaScript · spring physics | [Live ↗](https://tactile-manjil.vercel.app) |
+| **[Packet Runner](https://github.com/Manjil100/packet-runner)** | A subnetting game: route packets to the right subnet before they hit the firewall | JavaScript · 21 tests · Web Audio | [Play ↗](https://packet-runner-manjil.vercel.app) |
 | **[Smart Café](https://github.com/Manjil100/Smart-Caf-ordering-system)** | Café ordering system: customers order by phone, staff track orders live | React · Supabase Realtime · Row Level Security | |
 | **[APEX MOTION](https://github.com/Manjil100/apex-motion-configurator)** | 3D car configurator with accounts and saved builds (in progress) | Next.js · TypeScript · Three.js · Supabase | [Live ↗](https://apex-motion-configurator.vercel.app) |
 | **[RepairIQ](https://github.com/Manjil100/Repair)** | Mobile app for booking and tracking phone repairs | React Native · Expo · Supabase | |
