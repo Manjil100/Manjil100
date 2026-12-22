@@ -41,8 +41,4 @@ I'm in the final year of a **Bachelor of Applied Information Technology** at Toi
 
 **Also:** IPv4 subnetting and VLSM · Cisco Packet Tracer · phone, laptop and console repair · Windows and macOS installs and troubleshooting
 
-### Right now
 
-- 🎓 Final year of my BAppIT at Toi Ohomai
-- 🛠️ Shipping a small project most days, so watch the green squares below
-- 🔐 Getting deeper into networking and security
