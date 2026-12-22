@@ -4,9 +4,9 @@
 
 I'm in the final year of a **Bachelor of Applied Information Technology** at Toi Ohomai in Tauranga, New Zealand (graduating 2027). By day I repair phones, laptops and game consoles at Techlord Technology. The rest of the time I build web apps, networking tools and interfaces that feel good to use.
 
-- 🖥️ **Portfolio:** [manjilkhatiwada.vercel.app](https://manjilkhatiwada.vercel.app). It's a terminal, so type `help`. Or use the [plain view](https://manjilkhatiwada.vercel.app/#plain).
-- 📫 **Email:** [khatiwadamanjil51@gmail.com](mailto:khatiwadamanjil51@gmail.com)
-- 🟢 **Open to** junior roles in web development, IT support and cybersecurity, anywhere in NZ
+- **Portfolio:** [manjilkhatiwada.vercel.app](https://manjilkhatiwada.vercel.app). It's a terminal, so type `help`. Or use the [plain view](https://manjilkhatiwada.vercel.app/#plain).
+- **Email:** [khatiwadamanjil51@gmail.com](mailto:khatiwadamanjil51@gmail.com)
+- **Open to** junior roles in web development, IT support and cybersecurity, anywhere in NZ
 
 ### Featured projects
 
